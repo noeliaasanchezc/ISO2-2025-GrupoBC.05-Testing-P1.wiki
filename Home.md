@@ -49,8 +49,15 @@ Contiene todas las pruebas unitarias desarrolladas para el proyecto.
   - Maven Surefire Plugin
   - JaCoCo Maven Plugin
                                  |
+## 📈 Analisis de resultados
+El análisis que ha proporcionado JaCoCo da un nivel de cobertura muy adecuado sobre la clase principal verficando que los métodos más relevantes han sido correctamente probados.  
+
+En las pruebas unitarias no ha habido ningún error, dando a entender un comportamiento correcto del sistema según los casos de prueba definidos.  
 
 ## 🧪 Parte Testing
+En esta sección se recoge todo el trabajo relacionado con la verificación y validación del software desarrollado en la Práctica 3 de Ingeniería del Software II.
+
+Se han aplicado pruebas unitarias automáticas utilizando JUnit 5, junto con herramientas de análisis de cobertura (**JaCoCo**) y ejecución de pruebas (**Maven Surefire**), con el objetivo de garantizar la corrección del código y medir el grado de cobertura alcanzado.
 La planificación de tareas será:  
 
 | 📌 Problema | 👥 Pareja 1: Lucia y Carlos            | 👥 Pareja 2: Mariam y Manuel            | 👥 Pareja 3: Noelia y Roberto            |
