@@ -13,6 +13,7 @@ Todos los documentos y resultados se encuentran en la **rama `develop`** del rep
 
 - 📁 **[Informe HTML de cobertura (pricipal)](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P1/blob/hotfix/target/site/jacoco/index.html)**     
   Informe visual generado por JaCoCo donde se puede comprobar la cobertura de líneas, métodos y ramas del código.
+<img width="1291" height="152" alt="image" src="https://github.com/user-attachments/assets/c895a853-f6f6-4f5f-b400-420924602e98" />.  
 
 - 📄 **[Informe XML de JaCoCo](https://github.com/noeliaasanchezc/ISO2-2025-GrupoBC.05-Testing-P1/blob/hotfix/target/site/jacoco/jacoco.xml)**    
   Archivo utilizado para análisis automático de la cobertura.
